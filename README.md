@@ -1,10 +1,14 @@
 <!-- Hi there and basic introduction -->
 <div align="center">
   <h1>
-    Hello!!
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px">     
-    <br>I'm <strong>Aryan Gupta</strong>
-  </h1>
+  Hello!!
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px">
+  <br>
+  I'm <strong>Aryan Gupta</strong>
+  <a href="https://drive.google.com/file/d/1rv9KaYfF_dC06UNBFhjd6CC4xo4HOZmO/view?usp=sharing" target="_blank">
+    👉 Resume
+  </a>
+</h1>
   <p><i>AI/ML | FULLSTACK | Systems | Open Source | 2× Hackathon Winner</i></p>
 
 <!--linked in, gmail and discord links-->
