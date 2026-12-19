@@ -36,10 +36,6 @@
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gupta.raj.aryan.2005@gmail.com" target="_blank">
     <img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" width="70" />
   </a>
-  &nbsp;&nbsp;
-  <a href="https://buymeacoffee.com/aryan27.max" target="_blank">
-    <img src="https://user-images.githubusercontent.com/74038190/216120974-24a76b31-7f39-41f1-a38f-b3c1377cc612.png" width="70" />
-  </a>
    &nbsp;&nbsp;
   <a href="https://medium.com/@gupta.raj.aryan.2005" target="_blank">
     <img src="https://user-images.githubusercontent.com/74038190/216122003-1c7d9078-357a-47f5-81c7-1c4f2552e143.png" alt="Feather" width="70" />
@@ -57,7 +53,6 @@
     alt="Profile Views" />
 </p>
 </div>
-
 
 <!--About me section-->
 <h2 align="left">
@@ -196,4 +191,12 @@ const Aryan = {
 Ak din code reh jayega mai push ho jaunga .......🥲
 
 ```
-
+<p align="center">
+  <a href="https://buymeacoffee.com/aryan27.max" target="_blank">
+    <img
+      src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
+      alt="Buy Me a Coffee"
+      width="270"
+    />
+  </a>
+</p>
